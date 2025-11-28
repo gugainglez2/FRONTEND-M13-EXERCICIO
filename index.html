@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício M13</title>
+    <link rel="stylesheet" href="./lib/bootstrap.min.css">
+    <style>
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 2;
+        }
+
+        .navbar-nav .nav-link {
+            color: #fff;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        
+        .navbar-nav .nav-link:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+        .navbar-nav .nav-link.active {
+            color: #fff;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        section {
+            background-color: rgb(255, 255, 255);
+            padding-top: 70px;
+        }
+
+        footer {
+            background-color: #f8f9fa;
+        }
+
+        #carousel {
+            max-height: 500px; 
+            overflow: hidden;
+        }
+
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .object-fit-top {
+            object-position: top;
+        }
+        
+        .carousel-caption {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header class="cabecalho w-100 bg-dark text-white"> 
+        <div class="navbar navbar-expand-lg">
+            <div class="container">
+                <a href="#inicio" class="text-decoration-none text-white">
+                    <h1>EBAC FLIX</h1>
+                </a>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <nav class="collapse navbar-collapse justify-content-end" id="menu">
+                    <ul class="nav navbar-nav nav-pills">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#inicio">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#planos">Planos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#cadastro">Cadastro</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="#cabecalho" data-bs-offset="100">
+        <section id="inicio">
+            <div class="container">
+                <div id="carousel" class="carousel carousel-fade slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div data-bs-interval="3000" class="carousel-item active">
+                            <img class="d-block w-100" src="https://cdn.pixabay.com/photo/2024/10/01/03/11/ai-generated-9087073_1280.jpg"/>
+                            <div class="carousel-caption">
+                                <h2>A magia do cinema, em sua casa</h2>
+                            </div>
+                        </div>
+                        <div data-bs-interval="3000" class="carousel-item">
+                            <img class="d-block w-100" src="https://cdn.pixabay.com/photo/2022/12/14/15/08/serie-7655567_1280.jpg"/>
+                            <div class="carousel-caption">
+                                <h2>Lançamento</h2>
+                            </div>
+                        </div>
+                        <div data-bs-interval="3000" class="carousel-item">
+                            <img class="d-block w-100" src="https://cdn.pixabay.com/photo/2017/01/08/15/10/mary-pickford-1963155_1280.jpg"/>
+                            <div class="carousel-caption">
+                                <h2>Filmes</h2>
+                            </div>
+                        </div>
+                        <div data-bs-interval="3000" class="carousel-item">
+                            <img class="d-block w-100" src="https://cdn.pixabay.com/photo/2021/05/11/05/57/men-6245003_1280.jpg"/>
+                            <div class="carousel-caption">
+                                <h2>Series</h2>
+                            </div>
+                        </div>
+                        <div data-bs-interval="3000" class="carousel-item">
+                            <img class="d-block w-100" src="https://cdn.pixabay.com/photo/2013/01/20/14/08/shooting-75599_1280.jpg"/>
+                            <div class="carousel-caption">
+                                <h2>Documentários</h2>
+                            </div>
+                        </div>
+                        <div data-bs-interval="3000" class="carousel-item">
+                            <img class="object-fit-top d-block w-100" src="https://cdn.pixabay.com/photo/2024/05/09/08/07/ai-generated-8750166_1280.jpg"/>
+                            <div class="carousel-caption">
+                                <h2>Animes</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <button data-bs-target="#carousel" data-bs-slide="prev" class="carousel-control-prev" type="button">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button data-bs-target="#carousel" data-bs-slide="next" class="carousel-control-next" type="button">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carousel" class="active" data-bs-slide-to="0"></button>
+                        <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                        <button type="button" data-bs-target="#carousel" data-bs-slide-to="3"></button>
+                        <button type="button" data-bs-target="#carousel" data-bs-slide-to="4"></button>
+                        <button type="button" data-bs-target="#carousel" data-bs-slide-to="5"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="planos">
+            <div class="container">
+                <h2 class="mb-5">Planos</h2>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card p-3">
+                            <h3 class="card-title">Mensal</h3>
+                            <h5 class="card-subtitle mb-2 text-muted">R$ 29,90/mês</h5>
+                            <p class="card-text">
+                                Desfrute do nosso catálogo completo por um mês. Cancele quando quiser.
+                            </p>
+                            <p>
+                                Esta assinatura contém anúncios durante a reprodução das mídias.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">Assinar</a>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card p-3">
+                            <h3 class="card-title">Mensal Plus</h3>
+                            <h5 class="card-subtitle mb-2 text-muted">R$ 39,90/mês</h5>
+                            <p class="card-text">
+                                Conteúdo em 4K e a possibilidade de assistir em até 4 telas simultâneas.
+                            </p>
+                            <p>Esta assinatura é livre de anúncios. Assista sem interrupções!</p>
+                            <a href="#" class="btn btn-primary mt-auto">Assinar</a>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card p-3">
+                            <h3 class="card-title">Anual</h3>
+                            <h5 class="card-subtitle mb-2 text-muted">R$ 299,00/ano </h5>
+                            <p class="card-text">
+                                Pague o equivalente a 10 meses e ganhe 2 meses grátis! Acesso completo.
+                            </p>
+                            <p>
+                                Esta assinatura contém anúncios durante a reprodução das mídias.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">Assinar</a>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card p-3">
+                            <h3 class="card-title">Anual Plus</h3>
+                            <h5 class="card-subtitle mb-2 text-muted">R$ 449,00/ano </h5>
+                            <p class="card-text">
+                                Melhor plano! 4K, 4 telas e acesso antecipado a lançamentos selecionados.
+                            </p>
+                            <p>Esta assinatura é livre de anúncios. Assista sem interrupções!</p>
+                            <a href="#" class="btn btn-primary mt-auto">Assinar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="cadastro">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 col-md-8">
+                        <div class="card card-cadastro mx-auto">
+                            <div class="card-header bg-primary text-white">
+                                <h2 class="h4 mb-0">CADASTRE-SE</h2>
+                            </div>
+                            <div class="card-body">
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="nome" class="form-label">Nome:</label>
+                                        <input type="text" class="form-control" id="nome" name="nome" placeholder="Seu nome completo" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Email:</label>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="exemplo@email.com" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="senha" class="form-label">Senha:</label>
+                                        <input type="password" class="form-control" id="senha" name="senha" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="telefone" class="form-label">Telefone:</label>
+                                        <input type="tel" class="form-control" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary w-100 mt-3">
+                                        Enviar Cadastro
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer id="contato" class="text-center py-4 text-secondary border-top border-light">
+            <div class="container">
+                <p class="mb-1">
+                    Entre em contato: 
+                    <a href="mailto:contato@ebacflix.com.br" class="text-secondary text-decoration-none">contato@ebacflix.com.br</a>
+                </p>
+                <p class="mb-0 text-muted">
+                    &copy; 2025 EBAC FLIX. Todos os direitos reservados.
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="./lib/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const scrollSpyEl = document.querySelector('[data-bs-spy="scroll"]')
+            if (scrollSpyEl) {
+                const scrollSpy = new bootstrap.ScrollSpy(document.body, {
+                    target: '#cabecalho',
+                    offset: 100
+                })
+            }
+        });
+    </script>
+</body>
+</html>
